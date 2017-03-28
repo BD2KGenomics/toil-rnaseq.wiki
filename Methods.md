@@ -1,5 +1,3 @@
-# Methods
-
 ## Tools
 
 | Tool     | Version | Description                                                                                                                                 |
