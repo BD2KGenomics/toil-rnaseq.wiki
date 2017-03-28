@@ -6,7 +6,7 @@
 | CutAdapt | 1.9     | Adapter trimming and quality checking by enforcing fastq samples are properly paired.                                                       |
 | STAR     | 2.4.2a  | Aligns fastq samples to the genome. Produces transcriptome bam for RSEM, and can optionally generate a genome-aligned bam and BigWig files. |
 | RSEM     | 1.2.25  | Performs quantification of RNA-seq data to produces count values for genes and isoforms.                                                    |
-| Kallisto | 0.42.4  | Performs quantification of RNA-seq data to produces counts for isoforms directly from fastq data.                                           |
+| Kallisto | 0.43.1  | Performs quantification of RNA-seq data to produces counts for isoforms directly from fastq data.                                           |
 
 All tool containers can be found on our [quay.io account](quay.io/organization/ucsc_cgl).
 
