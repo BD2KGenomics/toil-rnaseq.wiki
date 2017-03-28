@@ -36,6 +36,7 @@ Kallisto index was created using the transcriptome and annotation file with the 
 - FastQC is run with default options
 - CutAdapt is run with default options
 - Kallisto is run with `bootstraps` set to 100 and with the `--fusion` flag
+- STAR parameters came from ENCODE's [DCC pipeline](https://github.com/ENCODE-DCC/long-rna-seq-pipeline/blob/master/DAC/STAR_RSEM.sh)
 
 #### STAR
 
