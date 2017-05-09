@@ -8,19 +8,30 @@ be downloaded after creating an account which takes about 1 minute and is free.
     * `import synapseclient`
     * `syn = synapseclient.Synapse()`
     * `syn.login('foo@bar.com', 'password')`
-    * Get the RSEM reference (1 G)
+    * Get the RSEM reference (1 GB)
         * `syn.get('syn5889216', downloadLocation='.')`
-    * Get the Kallisto index (2 G)
+    * Get the Kallisto index (2 GB)
         * `syn.get('syn5886142', downloadLocation='.')`
-    * Get the STAR index (25 G)
+    * Get the STAR index (25 GB)
         * `syn.get('syn5886182', downloadLocation='.')`
         
 # RNA-seq Samples
 
-## Test Sample
-If you want an example sample to run through the pipeline, you can obtain a very small test sample [here](https://www.synapse.org/#!Synapse:syn8534857) or through the Synapse API: `syn.get('syn8534857', downloadLocation='.')`
+## Test Sample / Pipeline Test
+If you want an example sample that you can run on your laptop, you can obtain a small test sample and the corresponding inputs using the Synapse API:
 
- **CutAdapt** *must* be disabled for this sample or else the pipeline will fail.
+* `python`
+    * Get the sample (60 KB)
+        * `syn.get('syn9772187', downloadLocation='.')`
+        * `syn.get('syn9772188', downloadLocation='.')`
+    * Get the small RSEM reference (8 MB)
+        * `syn.get('syn9772189', downloadLocation='.')`
+    * Get the small STAR reference (2 GB)
+        * `syn.get('syn9772190', downloadLocation='.')`
+    * Get the Kallisto reference (1 GB, same as regular input)
+        * `syn.get('syn5886142', downloadLocation='.')`
+
+When running the pipeline, set the `CI` option in the config to `true`, so that it requests an appropriate amount of memory when running STAR.
 
 ## Other Samples
 
