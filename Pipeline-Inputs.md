@@ -21,7 +21,7 @@ be downloaded after creating an account which takes about 1 minute and is free.
 If you want an example sample that you can run on your laptop, you can obtain a small test sample and the corresponding inputs using the Synapse API:
 
 * `python`
-    * Get the sample (60 KB)
+    * Get the sample (500 KB)
         * `syn.get('syn9924961', downloadLocation='.')`
         * `syn.get('syn9924962', downloadLocation='.')`
     * Get the small RSEM reference (8 MB)
