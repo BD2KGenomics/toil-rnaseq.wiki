@@ -22,8 +22,8 @@ If you want an example sample that you can run on your laptop, you can obtain a 
 
 * `python`
     * Get the sample (60 KB)
-        * `syn.get('syn9772187', downloadLocation='.')`
-        * `syn.get('syn9772188', downloadLocation='.')`
+        * `syn.get('syn9924961', downloadLocation='.')`
+        * `syn.get('syn9924962', downloadLocation='.')`
     * Get the small RSEM reference (8 MB)
         * `syn.get('syn9772189', downloadLocation='.')`
     * Get the small STAR reference (2 GB)
