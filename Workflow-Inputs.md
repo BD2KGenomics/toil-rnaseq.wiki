@@ -1,4 +1,4 @@
-The CGL RNA-seq pipeline requires input files in order to run. These files are hosted on Synapse and can 
+The Toil RNA-seq workflow requires input files in order to run. These files are hosted on Synapse and can 
 be downloaded after creating an account which takes about 1 minute and is free. 
 
 * Register for a [Synapse account](https://www.synapse.org/#!RegisterAccount:0)
