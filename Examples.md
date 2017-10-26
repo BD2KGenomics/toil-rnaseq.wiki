@@ -1,6 +1,6 @@
 - [Example Commands](example-commands)
 - [Example Config](example-config)
-- [Distributed Run](Distributed Run)
+- [Distributed Run](distributed-run)
 
 ## Example Commands
 
