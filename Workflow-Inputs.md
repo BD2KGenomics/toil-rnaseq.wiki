@@ -14,6 +14,9 @@ be downloaded after creating an account which takes about 1 minute and is free.
         * `syn.get('syn5886142', downloadLocation='.')`
     * Get the STAR index (25 GB)
         * `syn.get('syn5886182', downloadLocation='.')`
+    * Get the Hera index (2 GB)
+        * `syn.get('syn11678373', downloadLocation='.')`
+
         
 # RNA-seq Samples
 
