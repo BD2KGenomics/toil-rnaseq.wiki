@@ -7,6 +7,7 @@
 | STAR     | 2.4.2a  | Aligns fastq samples to the genome. Produces transcriptome bam for RSEM, and can optionally generate a genome-aligned bam and BigWig files. |
 | RSEM     | 1.2.25  | Performs quantification of RNA-seq data to produces count values for genes and isoforms.                                                    |
 | Kallisto | 0.43.1  | Performs quantification of RNA-seq data to produces counts for isoforms directly from fastq data.                                           |
+| Hera     | 1.1     | Performs quantification of RNA-seq data to produces counts for isoforms directly from fastq data.                                           |
 
 All tool containers can be found on our [quay.io account](quay.io/organization/ucsc_cgl).
 
@@ -37,6 +38,7 @@ Kallisto index was created using the transcriptome and annotation file with the 
 - CutAdapt is run with default options
 - Kallisto is run with `bootstraps` set to 100 and with the `--fusion` flag
 - STAR parameters came from ENCODE's [DCC pipeline](https://github.com/ENCODE-DCC/long-rna-seq-pipeline/blob/master/DAC/STAR_RSEM.sh)
+- Hera is run with `bootstraps` set to 100 and and bam output suppressed (`-w 1`)
 
 #### STAR
 
