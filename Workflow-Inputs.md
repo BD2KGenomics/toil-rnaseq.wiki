@@ -1,6 +1,23 @@
-The Toil RNA-seq workflow requires input files in order to run. These files are hosted on Synapse and can 
-be downloaded after creating an account which takes about 1 minute and is free. 
+The Toil RNA-seq workflow requires input files in order to run. These files are hosted by both UC Santa Cruz and Synapse. Inputs were built using Gencode v23 and HG38 (see [Methods](https://github.com/BD2KGenomics/toil-rnaseq/wiki/Methods)).
 
+## Direct Links
+
+### Workflow Inputs
+- [Kallisto](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/kallisto_hg38.idx) (2.4G)
+- [STAR](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/starIndex_hg38_no_alt.tar.gz) (25G)
+- [RSEM](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/rsem_ref_hg38_no_alt.tar.gz) (1G)
+- [Hera](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/hera-index.tar.gz) (2.2G)
+
+### Test Data
+Example RNA-seq data and inputs that will run on a laptop.
+
+- [Read 1 Fastq](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/test-inputs/TEST_R1.fastq.gz) (226K)
+- [Read 2 Fastq](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/test-inputs/TEST_R2.fastq.gz) (226K)
+- [Test BAM](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/test-inputs/chr6.test.bam) (1.5M)
+- [RSEM (small)](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/test-inputs/rsem_ref_chr6.tar.gz) (8.8M)
+- [STAR (smaller)](http://hgwdev.soe.ucsc.edu/~jtvivian/toil-rnaseq-inputs/test-inputs/starIndex_chr6.tar.gz) (2G)
+
+## Synapse
 * Register for a [Synapse account](https://www.synapse.org/#!RegisterAccount:0)
 * Either download the samples from the [website GUI](https://www.synapse.org/#!Synapse:syn5886029) or use the Python API
 * `pip install synapseclient`
@@ -17,11 +34,7 @@ be downloaded after creating an account which takes about 1 minute and is free.
     * Get the Hera index (2 GB)
         * `syn.get('syn11678373', downloadLocation='.')`
 
-        
-# RNA-seq Samples
-
-## Test Sample / Pipeline Test
-If you want an example sample that you can run on your laptop, you can obtain a small test sample and the corresponding inputs using the Synapse API:
+#### Test Inputs
 
 * `python`
     * Get the sample (500 KB)
