@@ -64,8 +64,4 @@ ci-test:
 
 ## Distributed Run
 
-See the Toil documentation: [Launching a Toil Workflow in AWS](https://toil.readthedocs.io/en/3.11.0/gettingStarted/quickStart.html#launching-a-toil-workflow-in-aws)
-
-LEGACY: It is recommended you using Toil's auto-scaling provisioner instead of the below
-I have written an SOP for UCSC's Core Operations group that is 
-[available here](https://github.com/BD2KGenomics/core-operations/blob/master/SOPs/toil-rnaseq.sop.md). 
+See the Toil documentation: [Launching a Toil Workflow in AWS](https://toil.readthedocs.io/en/3.11.0/gettingStarted/quickStart.html#launching-a-toil-workflow-in-aws) and the example in the wiki [here](https://github.com/BD2KGenomics/toil-rnaseq/wiki/Auto-scaling-Example-Using-AWS).
