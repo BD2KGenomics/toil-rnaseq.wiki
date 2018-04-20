@@ -4,7 +4,7 @@
     - `ssh-add`
 - Install Toil and dependencies if not already installed
     - `sudo apt-get install build-essential python-dev libssl-dev libffi-dev`
-    - `pip install toil`
+    - `pip install toil[all]`
 
 #### Launch Cluster
 `toil launch-cluster aws-example --keyPairName yourkeypair@gmail.com --leaderNodeType t2.medium --zone us-west-2a`
