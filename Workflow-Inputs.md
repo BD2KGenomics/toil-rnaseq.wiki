@@ -1,4 +1,4 @@
-The Toil RNA-seq workflow requires input files in order to run. These files are hosted on Synapse. Inputs were built using Gencode v23 and HG38 (see [Methods](https://github.com/BD2KGenomics/toil-rnaseq/wiki/Methods)).
+The Toil RNA-seq workflow requires input files in order to run. These files are hosted on Synapse and by UC Santa Cruz. Inputs were built using Gencode v23 and HG38 (see [Methods](https://github.com/BD2KGenomics/toil-rnaseq/wiki/Methods)).
 
 ## Building Your Own Indices
 To build your own indices, a FASTA reference file is needed along with an annotation GTF. Simply supply the reference genome and GTF file to `toil-rnaseq-inputs`. 
@@ -8,6 +8,12 @@ An example command to generate indices for a mouse genome:
 ```
 toil-rnaseq-inputs --ref /mnt/mm10.fa --gtf /mnt/mouse-annotation.gtf --star --rsem --kallisto --hera
 ```
+
+## Direct Links
+* [STAR](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/starIndex_hg38_no_alt.tar.gz) [25G]
+* [RSEM](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/rsem_ref_hg38_no_alt.tar.gz) [1.1G]
+* [Kallisto](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/kallisto_hg38.idx) [2.4G]
+* [Hera](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/hera-index.tar.gz) [2.2G]
 
 ## Synapse
 * Register for a [Synapse account](https://www.synapse.org/#!RegisterAccount:0)
