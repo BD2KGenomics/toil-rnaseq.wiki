@@ -32,7 +32,7 @@ toil-rnaseq-inputs --ref /mnt/mm10.fa --gtf /mnt/mouse-annotation.gtf --star --r
     * Get the Hera index (2 GB)
         * `syn.get('syn11678373', downloadLocation='.')`
 
-#### Test Inputs
+# Test Inputs
 
 These inputs are used specifically for a test sample run during continuous integration. The test sample was generated from reads mapped to chromosome 6. Ensure the `ci` option is enabled in the config if attempting to run these test samples so the appropriate resources are requested.
 
