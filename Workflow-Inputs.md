@@ -34,6 +34,18 @@ toil-rnaseq-inputs --ref /mnt/mm10.fa --gtf /mnt/mouse-annotation.gtf --star --r
 
 #### Test Inputs
 
+These inputs are used specifically for a test sample run during continuous integration. The test sample was generated from reads mapped to chromosome 6. Ensure the `ci` option is enabled in the config if attempting to run these test samples so the appropriate resources are requested.
+
+* [Test Sample](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/chr6_paired.tar.gz)
+
+## Direct Links
+
+*  [Small RSEM Reference](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/rsem_ref_chr6.tar.gz)
+* [Small STAR Index](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/starIndex_chr6.tar.gz)
+
+
+## Synapse
+
 * `python`
     * Get the sample (500 KB)
         * `syn.get('syn9924961', downloadLocation='.')`
