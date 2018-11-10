@@ -40,8 +40,10 @@ These inputs are used specifically for a test sample run during continuous integ
 
 ## Direct Links
 
-*  [Small RSEM Reference](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/rsem_ref_chr6.tar.gz)
-* [Small STAR Index](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/starIndex_chr6.tar.gz)
+*  [Small RSEM Reference](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/rsem_ref_chr6.tar.gz) [8.8M]
+* [Small STAR Index](http://courtyard.gi.ucsc.edu/~jvivian/toil-rnaseq-inputs/continuous_integration/starIndex_chr6.tar.gz) [2.0G]
+
+There are no specific test inputs for Hera and Kallisto, just use the standard inputs. 
 
 
 ## Synapse
