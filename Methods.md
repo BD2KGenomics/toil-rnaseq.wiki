@@ -21,7 +21,7 @@ genome, use the `s3cmd` tool with the `requester-pays` option and download:
 `s3://cgl-pipeline-inputs/rnaseq_cgl/hg38_no_alt.fa`.
 
 Gencode v23 annotations were downloaded from [Gencode](http://www.gencodegenes.org/releases/23.html). Comprehensive 
-gene annotation (Regions=CHR) GTF was used to generate all additional reference input data.
+gene annotation (Regions=CHR) GTF was used to generate reference input data.
 
 STAR index was created using the reference genome and annotation file with the following Docker command:
 `sudo docker run -v $(pwd):/data quay.io/ucsc_cgl/star --runThreadN 32 --runMode genomeGenerate --genomeDir /data/genomeDir --genomeFastaFiles hg38.fa --sjdbGTFfile gencode.v23.annotation.gtf`
